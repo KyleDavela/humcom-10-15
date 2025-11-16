@@ -165,6 +165,7 @@ public class PastPresentFuture{
                 System.out.println("The amount is less than 100 Pesos.");
                 }
                 break;
+                
             case 5:
                 System.out.print("Enter the number of seconds: ");
                 int seconds = input.nextInt();
